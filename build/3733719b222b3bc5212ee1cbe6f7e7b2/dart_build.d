@@ -1,0 +1,1 @@
+ /Users/edgardopanchana/FlutterProjects/5Sabado16/bloc_app_solucion/build/3733719b222b3bc5212ee1cbe6f7e7b2/dart_build_result.json: 
